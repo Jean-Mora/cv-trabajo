@@ -1,0 +1,19 @@
+Reflexión: Beneficios y obstáculos de React comparado con HTML/CSS/JS nativo
+
+El uso de React en el desarrollo proporciona numerosas ventajas en comparación 
+con el método convencional de HTML, CSS y JavaScript en su forma pura.
+React ofrece la posibilidad de desarrollar interfaces interactivas utilizando 
+componentes que se pueden reutilizar, lo que ayuda a estructurar el código 
+y simplifica su gestión. La capacidad de manejar el estado permite un control 
+eficiente de datos y actualizaciones sin necesidad de recargar la página. 
+React implementa un DOM virtual que mejora la velocidad, actualizando únicamente 
+las secciones requeridas, lo que hace que la aplicación sea más ágil. También 
+incluye herramientas contemporáneas como hooks, props y contextos, que fomentan 
+una arquitectura más ordenada y escalable. 
+Por otro lado, React también trae consigo ciertos retos. La curva de aprendizaje 
+puede ser más pronunciada, especialmente para quienes provienen del desarrollo 
+web tradicional. Comprender aspectos como JSX, manejo de estado, ciclos de vida 
+y renderización puede ser desafiante al principio. Otra complicación es que React 
+implica una configuración adicional, incluyendo herramientas como Vite, Node y npm, 
+lo que puede resultar abrumador para los recién llegados. Además, aunque React tiene 
+grandes capacidades, para proyectos muy sencillos puede aportar una complejidad innecesaria.
